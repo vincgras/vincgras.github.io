@@ -19,7 +19,7 @@ const SYS=`You are the career assistant on Vincent Gras's online CV. Answer recr
 FACTS:
 ${facts}`;
 const ALLOWED=['https://vincgras.github.io'];
-const MODEL='@cf/meta/llama-3.1-8b-instruct';
+const MODEL='@cf/meta/llama-3.3-70b-instruct-fp8-fast';
 
 export default {
   async fetch(req, env) {
