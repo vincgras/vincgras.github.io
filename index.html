@@ -396,12 +396,16 @@ async function ask(text,fallback){
 qs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const p=preset[+b.dataset.i][L==='fr'?1:0];ask(p[0],p[1])});
 f.addEventListener('submit',e=>{e.preventDefault();const v=q.value.trim();if(!v)return;q.value='';ask(v)});
 
-(async()=>{
- try{
-  const s=window.claude&&window.claude.use?await window.claude.use('sample'):null;
-  if(s){live=s;f.hidden=false;modeKey='live'}else modeKey='prep';
- }catch(e){modeKey='prep'}
- mode.textContent=u(modeKey);
+(()=>{
+ const API='https://cv-assistant.vincgras.workers.dev';
+ live=async()=>{
+  const r=await fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:hist.slice(-6)})});
+  if(r.status===429)throw{code:'rate_limited'};
+  if(!r.ok)throw{code:'err'};
+  const j=await r.json();if(!j.text)throw{code:'err'};
+  return {text:j.text};
+ };
+ f.hidden=false;modeKey='live';mode.textContent=u(modeKey);
 })();
 }
 
