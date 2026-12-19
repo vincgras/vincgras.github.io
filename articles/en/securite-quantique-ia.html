@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Security: quantum computing and AI are changing the rules · Vincent Gras</title><link rel="alternate" hreflang="fr" href="../securite-quantique-ia.html"><meta name="description" content="Data you encrypt today could be read tomorrow. The countdown has already started."><meta name="author" content="Vincent Gras">
+<meta property="og:title" content="Security: quantum computing and AI are changing the rules"><meta property="og:description" content="Data you encrypt today could be read tomorrow. The countdown has already started."><meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--n:#071a3d;--n2:#0c2a63;--b:#2f6bff;--c:#5cc8ff;--ice:#dbe8ff;--bg:light-dark(#f6f8fd,#060f24);--ink:light-dark(#0b1630,#e6edfb);--mute:light-dark(#4b5876,#9aabcd);--rule:light-dark(#dfe5f2,#1b2a4d);--card:light-dark(#ffffff,#0c1a3a)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.15}
+a{color:inherit}.w{max-width:760px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+header{background:radial-gradient(900px 500px at 85% 10%,#2f6bff55,transparent 60%),linear-gradient(160deg,var(--n2),var(--n) 60%);color:#fff;padding-bottom:48px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;flex-wrap:wrap}
+nav b{font-family:"Inter Tight";font-size:18px;display:flex;align-items:center;gap:10px}nav b i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
+nav a{text-decoration:none;color:var(--ice);font-weight:500;font-size:15px;margin-left:18px}nav a:hover{color:#fff;text-decoration:underline}
+.kicker{color:var(--c);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-top:28px}
+header h1{font-size:clamp(30px,5vw,46px);margin:10px 0 14px;letter-spacing:-.02em}
+.by{color:#c9d6f2;font-size:15px}
+article{padding-block:44px}article h2{font-size:26px;margin:40px 0 10px}
+article p strong:only-child{display:block;font:700 22px/1.35 "Inter Tight";color:var(--b)}
+article em{color:var(--mute)}article li{margin:6px 0}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--rule);padding-block:28px 56px}
+.pn a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px;text-decoration:none}.pn a:hover{border-color:var(--b)}
+.pn small{color:var(--mute);display:block}.pn .nx{text-align:right;grid-column:2}
+.list{list-style:none;padding:0;margin:40px 0 64px;display:grid;gap:16px}
+.list a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:22px;text-decoration:none}.list a:hover{border-color:var(--b)}
+.list small{color:var(--b);font-weight:600}.list h2{font-size:22px;margin:6px 0}.list p{margin:0;color:var(--mute)}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:24px 0 40px}
+</style></head><body>
+<header><div class="w"><nav><b><i></i>Vincent Gras</b><div><a href="../../index.html">CV</a><a href="index.html">Articles</a><a href="../securite-quantique-ia.html" lang="fr">Français</a><a href="https://www.linkedin.com/in/vincentgras/">LinkedIn ↗</a></div></nav><div class="kicker">Digital transformation series · 8/8</div><h1>Security: quantum computing and AI are changing the rules</h1><div class="by">Vincent Gras · December 2026</div></div></header>
+<main class="w"><article><p><strong>Data you encrypt today could be read tomorrow. The countdown has already started.</strong></p>
+<p><em>Bonus article. After strategy, data, AI and governance, a topic many leadership teams are still putting off: the arrival of quantum computing and what it means for company security.</em></p>
+<h2>The announced end of RSA and elliptic curves</h2>
+<p>Almost all of a company's digital security rests on public-key cryptography: RSA, and elliptic curves such as ECDSA or EdDSA. It protects connections to websites and applications, VPNs, email, electronic signatures, software updates and the authentication of connected devices.</p>
+<p>Its strength relies on mathematical problems that classical computers would take thousands of years to solve. A sufficiently powerful quantum computer could solve them in a few hours. The day such a machine exists, these keys will lose most of their protection.</p>
+<p>Symmetric encryption, such as AES, is much less exposed: doubling key length is enough to protect it. The real work therefore concerns public-key cryptography, wherever it is used.</p>
+<h2>Why act now</h2>
+<p>Nobody can say for sure when a quantum computer able to break RSA will appear. But waiting for that day would be a mistake, for two reasons.</p>
+<p><strong>Harvest now, decrypt later.</strong> Attackers are already intercepting and storing encrypted data, waiting until they can decrypt it. Anything that must stay confidential for years is therefore already exposed: patents, industrial processes, contracts, HR data, health data.</p>
+<p><strong>The deadlines are already set.</strong> NIST, the US standards body, published the first post-quantum cryptography standards in August 2024: ML-KEM for key exchange, ML-DSA and SLH-DSA for signatures. It plans to deprecate RSA and elliptic curves after 2030, then disallow them in its standards after 2035. In Europe, the roadmap published in June 2025 asks member states to start the transition by the end of 2026, and to protect critical infrastructure by the end of 2030 at the latest.</p>
+<p>These dates seem far away. But a cryptographic migration touches almost every system, application and device, and takes several years. Now is the time to start.</p>
+<h2>Meanwhile, AI is already speeding up the race</h2>
+<p>Quantum is a threat a few years out. AI is changing security today. It helps find vulnerabilities much faster, for defenders and attackers alike. As a result, security patches are released more and more often, and the time between a vulnerability being disclosed and exploited keeps shrinking.</p>
+<p>In this context, patching once a quarter is no longer enough. The company must be able to deploy every new patch very quickly, across all its systems, starting with its infrastructure: servers, network, cloud, workstations, industrial equipment. That requires an up-to-date inventory, fast testing, automated deployment and continuous tracking of what is and isn't up to date.</p>
+<p>It's the same muscle as for the post-quantum transition: knowing your information system and being able to evolve it fast. Security is no longer a state to reach; it's a continuous process.</p>
+<h2>The action plan for the company</h2>
+<p>The good news: you don't need to be a physicist to prepare. You need a methodical approach, driven by IT and backed by leadership.</p>
+<ol>
+<li><strong>Build a cryptographic inventory.</strong> Where are RSA and elliptic curves used? Certificates, VPNs, applications, code signing, connected devices, ERP, partners. You can't migrate what you don't know.</li>
+<li><strong>Prioritise by data lifetime.</strong> Information that must stay secret for ten years or more goes first, along with critical systems and long-lived equipment.</li>
+<li><strong>Aim for crypto-agility.</strong> Design systems so you can change algorithms without rewriting everything. This migration won't be the last.</li>
+<li><strong>Go through a hybrid phase.</strong> Combine classical and post-quantum algorithms during the transition, so you stay protected even if one of them turns out to be weak.</li>
+<li><strong>Bring suppliers on board.</strong> Require a post-quantum roadmap in contracts and tenders: software vendors, hosting providers, equipment manufacturers.</li>
+<li><strong>Industrialise patch management.</strong> Deploy security patches continuously and automatically across the whole infrastructure, and put the entire topic on the risk map, the multi-year budget and the executive committee's agenda.</li>
+</ol>
+<p>To give an order of magnitude: the inventory is the first deliverable, achievable in a few months. The full migration takes years, at the pace of system renewals and compatible versions delivered by vendors. Most of the cost sits within projects already planned, provided the post-quantum requirement is built in from now on.</p>
+<p>Industry deserves particular attention. Sensors, controllers and field equipment often stay in service for fifteen or twenty years. A device installed today with classical cryptography will still be there when that cryptography has become vulnerable. New purchases should therefore already provide for cryptographic updates.</p>
+<p>Finally, beware of shortcuts. The topic is already attracting "quantum-safe" offers presented as miracle cures. As with AI, fear is a bad advisor: there's no point urgently replacing systems that work before vendors have delivered compatible, standardised versions. The urgency is the inventory and the planning, not the purchase.</p>
+<h2>Anticipate rather than endure</h2>
+<p>Quantum computing isn't here yet, but its consequences for security have already begun. Companies that inventory their cryptography, build their agility and bring their suppliers on board today will make this transition calmly, over several years. The others will do it in a rush, at the worst possible moment.</p>
+<p>As with AI, the key isn't the technology itself. It's the ability to know your information system, govern it and evolve it.</p>
+<p>That is the logic I argue throughout my article series: well-understood data and systems, clear governance, and teams able to evolve their tools fast. What prepares a company for AI also prepares it for quantum.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.helpnetsecurity.com/2026/10/28/nist-post-quantum-cryptography-migration-roadmap/">Transition to Post-Quantum Cryptography Standards, NIST IR 8547</a></li>
+<li><a href="https://digital-strategy.ec.europa.eu/en/news/eu-reinforces-its-cybersecurity-post-quantum-cryptography">EU reinforces its cybersecurity with post-quantum cryptography, European Commission, June 2025</a></li>
+</ul></article><div class="pn"><a href="gouvernance-ia-au-quotidien.html"><small>← Previous article</small>Governing AI day to day: legal, harness and skills</a></div></main><footer>© 2026 Vincent Gras · Digital Business Solutions Director</footer></body></html>
