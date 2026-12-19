@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Governing AI day to day: legal, harness and skills · Vincent Gras</title><link rel="alternate" hreflang="fr" href="../gouvernance-ia-au-quotidien.html"><meta name="description" content="An AI policy sitting in a drawer protects no one. Governance that lives inside the tools does."><meta name="author" content="Vincent Gras">
+<meta property="og:title" content="Governing AI day to day: legal, harness and skills"><meta property="og:description" content="An AI policy sitting in a drawer protects no one. Governance that lives inside the tools does."><meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--n:#071a3d;--n2:#0c2a63;--b:#2f6bff;--c:#5cc8ff;--ice:#dbe8ff;--bg:light-dark(#f6f8fd,#060f24);--ink:light-dark(#0b1630,#e6edfb);--mute:light-dark(#4b5876,#9aabcd);--rule:light-dark(#dfe5f2,#1b2a4d);--card:light-dark(#ffffff,#0c1a3a)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.15}
+a{color:inherit}.w{max-width:760px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+header{background:radial-gradient(900px 500px at 85% 10%,#2f6bff55,transparent 60%),linear-gradient(160deg,var(--n2),var(--n) 60%);color:#fff;padding-bottom:48px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;flex-wrap:wrap}
+nav b{font-family:"Inter Tight";font-size:18px;display:flex;align-items:center;gap:10px}nav b i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
+nav a{text-decoration:none;color:var(--ice);font-weight:500;font-size:15px;margin-left:18px}nav a:hover{color:#fff;text-decoration:underline}
+.kicker{color:var(--c);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-top:28px}
+header h1{font-size:clamp(30px,5vw,46px);margin:10px 0 14px;letter-spacing:-.02em}
+.by{color:#c9d6f2;font-size:15px}
+article{padding-block:44px}article h2{font-size:26px;margin:40px 0 10px}
+article p strong:only-child{display:block;font:700 22px/1.35 "Inter Tight";color:var(--b)}
+article em{color:var(--mute)}article li{margin:6px 0}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--rule);padding-block:28px 56px}
+.pn a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px;text-decoration:none}.pn a:hover{border-color:var(--b)}
+.pn small{color:var(--mute);display:block}.pn .nx{text-align:right;grid-column:2}
+.list{list-style:none;padding:0;margin:40px 0 64px;display:grid;gap:16px}
+.list a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:22px;text-decoration:none}.list a:hover{border-color:var(--b)}
+.list small{color:var(--b);font-weight:600}.list h2{font-size:22px;margin:6px 0}.list p{margin:0;color:var(--mute)}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:24px 0 40px}
+</style></head><body>
+<header><div class="w"><nav><b><i></i>Vincent Gras</b><div><a href="../../index.html">CV</a><a href="index.html">Articles</a><a href="../gouvernance-ia-au-quotidien.html" lang="fr">Français</a><a href="https://www.linkedin.com/in/vincentgras/">LinkedIn ↗</a></div></nav><div class="kicker">Digital transformation series · 7/7</div><h1>Governing AI day to day: legal, harness and skills</h1><div class="by">Vincent Gras · December 2026</div></div></header>
+<main class="w"><article><p><strong>An AI policy sitting in a drawer protects no one. Governance that lives inside the tools does.</strong></p>
+<p><em>Seventh and final article in the series. The fourth set out the principles: empowering the business without losing control. This one gets concrete: how to make that governance work day to day, with the legal department, a harness for continuous improvement and shared skills.</em></p>
+<h2>From policy to practice</h2>
+<p>Many companies have published an AI usage policy. A few pages, signed once, quickly forgotten. Meanwhile, uses multiply: assistants, automations, agents acting inside applications. So do the risks: sensitive data sent to the wrong place, unchecked answers copied into a contract, tools drifting without anyone noticing.</p>
+<p>Useful AI governance doesn't just state what is allowed. It is built into the tools themselves, improves continuously and adapts to each type of user.</p>
+<h2>Governance built with the legal department</h2>
+<p>AI governance can't be IT's job alone. It is built with the legal department from the start, not at the end of the chain to approve what is already running.</p>
+<p>Together, they handle the questions that commit the company:</p>
+<ul>
+<li><strong>Regulatory compliance</strong>: GDPR for personal data, the European AI Act for classifying uses by risk level.</li>
+<li><strong>Supplier contracts</strong>: no training on company data, data location and retention, liability in case of incident.</li>
+<li><strong>Intellectual property</strong>: who owns what the AI produces, and which customer or partner data may go into it.</li>
+<li><strong>Accountability</strong>: content produced by AI and sent outside remains the responsibility of the person who sends it.</li>
+</ul>
+<p>Legal isn't there to slow things down. It gives teams a clear framework in which they can move fast and with confidence.</p>
+<h2>Rules applied to every prompt</h2>
+<p>Once the legal framework is set, it has to be turned into rules the AI applies by itself, on every request, without relying on the user's vigilance. That is the shift from a written policy to an executed one.</p>
+<p>Modern AI tools already allow this. Take Claude Code, Anthropic's coding assistant. A company can define instruction files and organisation-managed settings that apply automatically to every session and every prompt, whoever the developer. These rules state, for example, which commands the AI may run, which files it must never read, which secrets it must never expose, and which coding standards it must follow.</p>
+<p>The same principle applies to every use of AI in the company. The task is to define, once and for all and at organisation level, two families of rules:</p>
+<ul>
+<li><strong>Ethical rules</strong>: no automated decision about a person without human validation, no discrimination, transparency when content is AI-generated, respect for customers and partners.</li>
+<li><strong>Security rules</strong>: forbidden data, actions that require human confirmation, approved tools and sources, no passwords or secrets in a prompt, traceability of every action.</li>
+</ul>
+<p>These rules are written with legal, security and the business, then deployed centrally. Users can't switch them off. Every prompt, whether from a developer, a buyer or a salesperson, goes through the same set of rules.</p>
+<p>These rules aren't enough on their own. An instruction given to an AI can be bypassed, for instance through prompt injection: a malicious instruction hidden in a document, an email or a web page the AI reads. Security therefore relies on defence in depth, where rules are just one layer among others:</p>
+<ul>
+<li><strong>Access rights</strong>: the AI only reaches the data and actions allowed for the user, never more.</li>
+<li><strong>Data loss prevention</strong>: technical controls block sensitive information from leaving, whatever the prompt says.</li>
+<li><strong>Human confirmation</strong> for any irreversible action: sending, paying, deleting, publishing.</li>
+<li><strong>Logging and monitoring</strong>: every AI action is traced and abnormal behaviour is detected.</li>
+<li><strong>Regular testing</strong> that deliberately tries to bypass the rules, to find the gaps before others do.</li>
+</ul>
+<p>If one rule is bypassed, the other layers hold.</p>
+<h2>A harness to improve AI continuously</h2>
+<p>On its own, an AI model knows neither your processes, nor your rules, nor your data. What makes the difference is the harness: the environment the company builds around the models. It sets the instructions, the tools the AI can use, the guardrails, the activity logs and the tests.</p>
+<p>This harness is the mandatory gateway for every use. It ensures the AI behaves the same way, within the company's limits, whatever model sits behind it. And it lets you switch models when a better one comes out, without rebuilding everything.</p>
+<p>Above all, it makes continuous improvement possible. Every piece of user feedback — a wrong answer, a misunderstood task, a new request — is collected, analysed and turned into a fix: a clarified instruction, an added guardrail, a new test. The loop is simple: users report, the AI team fixes, the harness improves, and everyone benefits at once.</p>
+<h2>Shared skills, applied systematically</h2>
+<p>Skills are packaged know-how that the AI applies whenever a task calls for it: writing a proposal in the company format, reviewing a contract against legal's checklist, extracting ERP data according to access rules, producing a compliant quality report. They carry best practices, but also security and confidentiality rules.</p>
+<p>Their strength lies in being applied systematically. A rule written in a policy depends on everyone's memory. A rule written into a skill applies to every use, for everyone, effortlessly.</p>
+<p>That requires central coordination:</p>
+<ul>
+<li><strong>A single catalogue</strong> of approved skills, so each team doesn't reinvent its own.</li>
+<li><strong>An owner for each skill</strong>, business or IT, accountable for its content and updates.</li>
+<li><strong>Validation before release</strong>, with legal for sensitive skills.</li>
+<li><strong>Automatic deployment</strong> to all relevant users, with updates fed by feedback from the harness.</li>
+</ul>
+<h2>Clear rules for each type of user</h2>
+<p>Not everyone uses AI the same way, and the rules have to follow. As with application access, they derive from each person's role:</p>
+<p>| User | What they can do | Key rules |
+| --- | --- | --- |
+| All employees | Approved assistants and skills, within their data scope | Approved tools only, check before sending outside, nothing confidential outside the framework |
+| Business champions | Build automations and tools for their team | Approved platforms, tools declared in the inventory, validation before release |
+| AI team and IT | Evolve the harness, skills and integrations | Tests before production, traceability, security review |
+| Sensitive data (HR, finance, health) | Specific uses, case by case | Approval from legal and the data owner |</p>
+<p>These rules don't live in a document: they are carried by account rights, the harness and the skills. And they are explained to everyone in short, regular training sessions.</p>
+<h2>Living governance</h2>
+<p>Legal, harness, skills and role-based rules form a single system. Legal sets the framework, skills and the harness apply it automatically, and user feedback improves it continuously. That is what lets you open AI to the whole company without ever losing control.</p>
+<p>This is the last article in the series. Strategy, a data-centric foundation, AI at scale, governance, collaboration, the make choice and day-to-day governance form a whole: remove one piece and everything wobbles. What about you — which of these pieces is hardest to put in place in your organisation?</p></article><div class="pn"><a href="ia-buy-ou-make.html"><small>← Previous article</small>AI in business: don&#x27;t buy fear, build your own tools</a></div></main><footer>© 2026 Vincent Gras · Digital Business Solutions Director</footer></body></html>
