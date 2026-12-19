@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devenir data-centric : structurer avant de parler d’IA · Vincent Gras</title><meta name="description" content="Arrêtez les POC d’IA tant que votre donnée n’est pas propre."><meta name="author" content="Vincent Gras">
+<meta property="og:title" content="Devenir data-centric : structurer avant de parler d’IA"><meta property="og:description" content="Arrêtez les POC d’IA tant que votre donnée n’est pas propre."><meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--n:#071a3d;--n2:#0c2a63;--b:#2f6bff;--c:#5cc8ff;--ice:#dbe8ff;--bg:light-dark(#f6f8fd,#060f24);--ink:light-dark(#0b1630,#e6edfb);--mute:light-dark(#4b5876,#9aabcd);--rule:light-dark(#dfe5f2,#1b2a4d);--card:light-dark(#ffffff,#0c1a3a)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.15}
+a{color:inherit}.w{max-width:760px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+header{background:radial-gradient(900px 500px at 85% 10%,#2f6bff55,transparent 60%),linear-gradient(160deg,var(--n2),var(--n) 60%);color:#fff;padding-bottom:48px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;flex-wrap:wrap}
+nav b{font-family:"Inter Tight";font-size:18px;display:flex;align-items:center;gap:10px}nav b i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
+nav a{text-decoration:none;color:var(--ice);font-weight:500;font-size:15px;margin-left:18px}nav a:hover{color:#fff;text-decoration:underline}
+.kicker{color:var(--c);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-top:28px}
+header h1{font-size:clamp(30px,5vw,46px);margin:10px 0 14px;letter-spacing:-.02em}
+.by{color:#c9d6f2;font-size:15px}
+article{padding-block:44px}article h2{font-size:26px;margin:40px 0 10px}
+article p strong:only-child{display:block;font:700 22px/1.35 "Inter Tight";color:var(--b)}
+article em{color:var(--mute)}article li{margin:6px 0}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--rule);padding-block:28px 56px}
+.pn a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px;text-decoration:none}.pn a:hover{border-color:var(--b)}
+.pn small{color:var(--mute);display:block}.pn .nx{text-align:right;grid-column:2}
+.list{list-style:none;padding:0;margin:40px 0 64px;display:grid;gap:16px}
+.list a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:22px;text-decoration:none}.list a:hover{border-color:var(--b)}
+.list small{color:var(--b);font-weight:600}.list h2{font-size:22px;margin:6px 0}.list p{margin:0;color:var(--mute)}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:24px 0 40px}
+</style></head><body>
+<header><div class="w"><nav><b><i></i>Vincent Gras</b><div><a href="../index.html">CV</a><a href="index.html">Articles</a><a href="https://www.linkedin.com/in/vincentgras/">LinkedIn ↗</a></div></nav><div class="kicker">Série transformation digitale · 2/5</div><h1>Devenir data-centric : structurer avant de parler d’IA</h1><div class="by">Vincent Gras · Décembre 2026</div></div></header>
+<main class="w"><article><p><strong>Arrêtez les POC d’IA tant que votre donnée n’est pas propre.</strong></p>
+<p><em>Deuxième article de la série. Après la stratégie, place au socle : une donnée centralisée, fiable, et que chacun peut consommer en toute sécurité.</em></p>
+<h2>Le vrai problème n’est pas l’outil, c’est la donnée</h2>
+<p>Dans un groupe multi-sites, la donnée vit partout : dans l’ERP, dans des fichiers Excel, dans des applications métier, dans les boîtes mail. Chaque filiale a ses habitudes, chaque département ses extractions. Résultat : trois chiffres différents pour la même question, et des heures perdues à les réconcilier.</p>
+<p>Les accès suivent le même désordre. Un compte par application, des droits ajoutés à la main au fil des demandes, rarement retirés au départ d’un collaborateur. Personne ne sait vraiment qui voit quoi.</p>
+<p>Ma conviction : avant de parler d’IA, il faut structurer les processus pour faire de la donnée le centre de l’organisation. Cela repose sur deux piliers indissociables : une identité unique pour chaque employé, et une source de vérité unique pour la donnée.</p>
+<h2>Pilier 1 : une identité unique, des droits qui suivent la personne</h2>
+<p>Premier chantier, souvent sous-estimé : chaque employé a un seul compte, dans un annuaire central de type Active Directory / Entra ID. Ce compte lui donne accès à l’ensemble des applications de l’entreprise en authentification unique (SSO) : l’ERP, la messagerie, les outils collaboratifs, les applications métier et la donnée.</p>
+<p>La clé, c’est la qualité des attributs portés par ce compte : société, site, département, fonction, niveau de responsabilité. Ces attributs viennent du système RH, qui fait foi, et se mettent à jour automatiquement à chaque embauche, mobilité ou départ.</p>
+<p>Sur ces attributs, on construit des groupes dynamiques. Un acheteur de la filiale française rejoint automatiquement le groupe « Achats – France ». S’il change de poste, il change de groupe. S’il quitte l’entreprise, tous ses accès tombent en même temps. Plus personne ne gère les droits à la main, application par application.</p>
+<p>Trois bénéfices immédiats :</p>
+<ul>
+<li><strong>La sécurité</strong> : le bon niveau d’accès, au bon moment, retiré sans oubli.</li>
+<li><strong>La conformité</strong> : on sait à tout instant qui a accès à quoi, et pourquoi.</li>
+<li><strong>L’expérience utilisateur</strong> : un seul identifiant, et les bons outils dès le premier jour.</li>
+</ul>
+<h2>Pilier 2 : le data lake, une source de vérité que chacun peut consommer</h2>
+<p>Deuxième chantier : réunir la donnée dans un data lake. Les données de l’ERP et des applications métier y sont répliquées en continu, dans un format ouvert et optimisé pour l’analyse. On arrête les extractions manuelles : tout le monde lit la même donnée, à jour.</p>
+<p>Mais centraliser ne suffit pas. Le nerf de la guerre, c’est de rendre cette donnée consommable par chacun, simplement, tout en respectant la confidentialité. Entre les sociétés du groupe d’abord : une filiale ne voit pas les chiffres d’une autre. En interne ensuite : les RH, la finance, la production et les commerciaux n’ont pas besoin des mêmes données.</p>
+<p>C’est là que les deux piliers se rejoignent. Les droits sur le data lake ne sont pas gérés à part : ils s’appuient sur les mêmes groupes dynamiques que le reste du système d’information. Le cloisonnement se fait par société et par rôle, au niveau des tables, des lignes et des colonnes. Un contrôleur de gestion se connecte avec son compte habituel et voit uniquement le périmètre qui le concerne.</p>
+<p>Et pour que la donnée soit vraiment utilisée, on la sert là où les gens travaillent déjà : dans Excel, dans les tableaux de bord, dans les outils du quotidien. Facile, direct, sécurisé, et fiable parce qu’il n’y a qu’une seule version de la vérité.</p>
+<p>Reste une question que la technique ne règle pas : qui est responsable de la donnée ? Chaque grand domaine (clients, articles, fournisseurs, équipements, finance) doit avoir un responsable métier identifié, garant de sa qualité et de ses règles d’accès. La DSI fournit les tuyaux ; les métiers sont propriétaires de ce qui coule dedans.</p>
+<h2>Le préalable à l’IA</h2>
+<p>Une fois ces deux piliers en place, l’IA devient enfin utile. Un assistant qui interroge la donnée de l’entreprise répond juste, parce que la donnée est fiable. Et il ne révèle rien à qui ne doit pas le savoir, parce qu’il hérite des mêmes droits que l’utilisateur qui lui pose la question.</p>
+<p>Sans ce socle, l’IA ne fait qu’amplifier le désordre : des réponses fausses tirées de données incohérentes, ou des fuites d’information entre services.</p>
+<p>Devenir data-centric n’est donc pas un projet technique. C’est un choix d’organisation : une identité unique par personne, une source de vérité unique pour la donnée, et des droits qui suivent automatiquement les rôles. C’est moins spectaculaire qu’une démo d’IA générative. Mais c’est ce qui fait la différence entre un POC qui impressionne et un déploiement qui dure.</p>
+<p>Dans le prochain article : comment bâtir sur ce socle pour déployer l’IA à l’échelle.</p></article><div class="pn"><a href="strategie-aux-projets.html"><small>← Article précédent</small>De la stratégie aux projets : piloter l’entreprise du sommet au terrain</a><a class="nx" href="ia-a-l-echelle.html"><small>Article suivant →</small>Déployer l’IA à l’échelle : du POC à la stratégie d’entreprise</a></div></main><footer>© 2026 Vincent Gras · Digital Business Solutions Director</footer></body></html>
