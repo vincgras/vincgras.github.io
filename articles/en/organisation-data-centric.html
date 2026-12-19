@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Becoming data-centric: get structured before you talk about AI · Vincent Gras</title><link rel="alternate" hreflang="fr" href="../organisation-data-centric.html"><meta name="description" content="Stop running AI pilots until your data is clean."><meta name="author" content="Vincent Gras">
+<meta property="og:title" content="Becoming data-centric: get structured before you talk about AI"><meta property="og:description" content="Stop running AI pilots until your data is clean."><meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--n:#071a3d;--n2:#0c2a63;--b:#2f6bff;--c:#5cc8ff;--ice:#dbe8ff;--bg:light-dark(#f6f8fd,#060f24);--ink:light-dark(#0b1630,#e6edfb);--mute:light-dark(#4b5876,#9aabcd);--rule:light-dark(#dfe5f2,#1b2a4d);--card:light-dark(#ffffff,#0c1a3a)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.15}
+a{color:inherit}.w{max-width:760px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+header{background:radial-gradient(900px 500px at 85% 10%,#2f6bff55,transparent 60%),linear-gradient(160deg,var(--n2),var(--n) 60%);color:#fff;padding-bottom:48px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;flex-wrap:wrap}
+nav b{font-family:"Inter Tight";font-size:18px;display:flex;align-items:center;gap:10px}nav b i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
+nav a{text-decoration:none;color:var(--ice);font-weight:500;font-size:15px;margin-left:18px}nav a:hover{color:#fff;text-decoration:underline}
+.kicker{color:var(--c);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-top:28px}
+header h1{font-size:clamp(30px,5vw,46px);margin:10px 0 14px;letter-spacing:-.02em}
+.by{color:#c9d6f2;font-size:15px}
+article{padding-block:44px}article h2{font-size:26px;margin:40px 0 10px}
+article p strong:only-child{display:block;font:700 22px/1.35 "Inter Tight";color:var(--b)}
+article em{color:var(--mute)}article li{margin:6px 0}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--rule);padding-block:28px 56px}
+.pn a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px;text-decoration:none}.pn a:hover{border-color:var(--b)}
+.pn small{color:var(--mute);display:block}.pn .nx{text-align:right;grid-column:2}
+.list{list-style:none;padding:0;margin:40px 0 64px;display:grid;gap:16px}
+.list a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:22px;text-decoration:none}.list a:hover{border-color:var(--b)}
+.list small{color:var(--b);font-weight:600}.list h2{font-size:22px;margin:6px 0}.list p{margin:0;color:var(--mute)}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:24px 0 40px}
+</style></head><body>
+<header><div class="w"><nav><b><i></i>Vincent Gras</b><div><a href="../../index.html">CV</a><a href="index.html">Articles</a><a href="../organisation-data-centric.html" lang="fr">Français</a><a href="https://www.linkedin.com/in/vincentgras/">LinkedIn ↗</a></div></nav><div class="kicker">Digital transformation series · 2/5</div><h1>Becoming data-centric: get structured before you talk about AI</h1><div class="by">Vincent Gras · December 2026</div></div></header>
+<main class="w"><article><p><strong>Stop running AI pilots until your data is clean.</strong></p>
+<p><em>Second article in the series. After strategy comes the foundation: data that is centralised, reliable, and that everyone can use safely.</em></p>
+<h2>The real problem isn't the tool, it's the data</h2>
+<p>In a multi-site group, data lives everywhere: in the ERP, in Excel files, in business applications, in mailboxes. Every subsidiary has its habits, every department its own extracts. The result: three different numbers for the same question, and hours lost reconciling them.</p>
+<p>Access rights follow the same mess. One account per application, rights added by hand request after request, rarely removed when someone leaves. Nobody really knows who sees what.</p>
+<p>My conviction: before talking about AI, you have to structure your processes to put data at the centre of the organisation. That rests on two inseparable pillars: a single identity for every employee, and a single source of truth for data.</p>
+<h2>Pillar 1: a single identity, with rights that follow the person</h2>
+<p>The first workstream, often underestimated: every employee has one account, in a central directory such as Active Directory / Entra ID. That account gives access to all of the company's applications through single sign-on (SSO): the ERP, email, collaboration tools, business applications and data.</p>
+<p>The key is the quality of the attributes carried by that account: company, site, department, job, level of responsibility. These attributes come from the HR system, which is the reference, and update automatically with every hire, internal move or departure.</p>
+<p>On top of these attributes, you build dynamic groups. A buyer in the French subsidiary automatically joins the "Procurement – France" group. If they change jobs, they change groups. If they leave the company, all their access goes at once. Nobody manages rights by hand anymore, application by application.</p>
+<p>Three immediate benefits:</p>
+<ul>
+<li><strong>Security</strong>: the right level of access, at the right time, removed without fail.</li>
+<li><strong>Compliance</strong>: you know at any moment who has access to what, and why.</li>
+<li><strong>User experience</strong>: a single login, and the right tools from day one.</li>
+</ul>
+<h2>Pillar 2: the data lake, a source of truth everyone can use</h2>
+<p>The second workstream: bring data together in a data lake. Data from the ERP and business applications is replicated continuously, in an open format optimised for analysis. Manual extracts stop: everyone reads the same, up-to-date data.</p>
+<p>But centralising isn't enough. The heart of the matter is making that data usable by everyone, simply, while respecting confidentiality. Between the group's companies first: one subsidiary doesn't see another's figures. Internally next: HR, finance, production and sales don't need the same data.</p>
+<p>This is where the two pillars meet. Rights on the data lake aren't managed separately: they rely on the same dynamic groups as the rest of the information system. Data is partitioned by company and by role, at table, row and column level. A financial controller logs in with their usual account and sees only the scope that concerns them.</p>
+<p>And for data to actually be used, you serve it where people already work: in Excel, in dashboards, in everyday tools. Easy, direct, secure, and reliable because there is only one version of the truth.</p>
+<p>One question remains that technology doesn't solve: who owns the data? Every major domain (customers, items, suppliers, equipment, finance) needs a named business owner, accountable for its quality and its access rules. IT provides the pipes; the business owns what flows through them.</p>
+<h2>The prerequisite for AI</h2>
+<p>Once these two pillars are in place, AI finally becomes useful. An assistant that queries company data gives the right answer, because the data is reliable. And it reveals nothing to anyone who shouldn't know, because it inherits the same rights as the user asking the question.</p>
+<p>Without this foundation, AI only amplifies the mess: wrong answers drawn from inconsistent data, or information leaking between departments.</p>
+<p>Becoming data-centric is therefore not a technical project. It is an organisational choice: one identity per person, one source of truth for data, and rights that automatically follow roles. It is less spectacular than a generative AI demo. But it is what makes the difference between a pilot that impresses and a deployment that lasts.</p>
+<p>In the next article: how to build on this foundation to deploy AI at scale.</p></article><div class="pn"><a href="strategie-aux-projets.html"><small>← Previous article</small>From strategy to projects: steering the company from the top to the shop floor</a><a class="nx" href="ia-a-l-echelle.html"><small>Next article →</small>Deploying AI at scale: from pilot to company strategy</a></div></main><footer>© 2026 Vincent Gras · Digital Business Solutions Director</footer></body></html>
