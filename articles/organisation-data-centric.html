@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devenir data-centric : structurer avant de parler d’IA · Vincent Gras</title><link rel="alternate" hreflang="en" href="en/organisation-data-centric.html"><meta name="description" content="Arrêtez les POC d’IA tant que votre donnée n’est pas propre."><meta name="author" content="Vincent Gras">
+<meta property="og:title" content="Devenir data-centric : structurer avant de parler d’IA"><meta property="og:description" content="Arrêtez les POC d’IA tant que votre donnée n’est pas propre."><meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--n:#071a3d;--n2:#0c2a63;--b:#2f6bff;--c:#5cc8ff;--ice:#dbe8ff;--bg:light-dark(#f6f8fd,#060f24);--ink:light-dark(#0b1630,#e6edfb);--mute:light-dark(#4b5876,#9aabcd);--rule:light-dark(#dfe5f2,#1b2a4d);--card:light-dark(#ffffff,#0c1a3a)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.15}
+a{color:inherit}.w{max-width:760px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+header{background:radial-gradient(900px 500px at 85% 10%,#2f6bff55,transparent 60%),linear-gradient(160deg,var(--n2),var(--n) 60%);color:#fff;padding-bottom:48px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;flex-wrap:wrap}
+nav b{font-family:"Inter Tight";font-size:18px;display:flex;align-items:center;gap:10px}nav b i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
+nav a{text-decoration:none;color:var(--ice);font-weight:500;font-size:15px;margin-left:18px}nav a:hover{color:#fff;text-decoration:underline}
+.kicker{color:var(--c);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-top:28px}
+header h1{font-size:clamp(30px,5vw,46px);margin:10px 0 14px;letter-spacing:-.02em}
+.by{color:#c9d6f2;font-size:15px}
+article{padding-block:44px}article h2{font-size:26px;margin:40px 0 10px}
+article p strong:only-child{display:block;font:700 22px/1.35 "Inter Tight";color:var(--b)}
+article em{color:var(--mute)}article li{margin:6px 0}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--rule);padding-block:28px 56px}
+.pn a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px;text-decoration:none}.pn a:hover{border-color:var(--b)}
+.pn small{color:var(--mute);display:block}.pn .nx{text-align:right;grid-column:2}
+.list{list-style:none;padding:0;margin:40px 0 64px;display:grid;gap:16px}
+.list a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:22px;text-decoration:none}.list a:hover{border-color:var(--b)}
+.list small{color:var(--b);font-weight:600}.list h2{font-size:22px;margin:6px 0}.list p{margin:0;color:var(--mute)}
+.grp{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:44px 0 0}
+h1.cover{font-size:clamp(40px,7vw,68px);margin:14px 0 8px}.subt{font:600 20px/1.4 "Inter Tight";color:var(--c);margin:0 0 14px}.intro{color:#c9d6f2;max-width:62ch;margin:0}
+.list{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:24px 0 40px}
+</style></head><body>
+<header><div class="w"><nav><b><i></i>Vincent Gras</b><div><a href="../index.html">CV</a><a href="index.html">Le Manifeste</a><a href="en/organisation-data-centric.html" lang="en">English</a><a href="https://www.linkedin.com/in/vincentgras/">LinkedIn ↗</a></div></nav><div class="kicker">Manifeste pour une industrie augmentée · Article 2/7</div><h1>Devenir data-centric : structurer avant de parler d’IA</h1><div class="by">Vincent Gras · Décembre 2026</div></div></header>
+<main class="w"><article><p><strong>Arrêtez les POC d’IA tant que votre donnée n’est pas propre.</strong></p>
+<p><em>Deuxième texte du Manifeste. Après la stratégie, le socle.</em></p>
+<p>Je le dis souvent en interne, et je le pense : la donnée, c’est le nerf de la guerre. Dans un groupe présent dans une dizaine de pays, elle vit partout. Dans l’ERP, dans des fichiers Excel qui circulent par mail, dans des applications métier, dans la tête de quelques personnes. Chaque filiale a ses habitudes et chaque service ses extractions maison. On finit par avoir trois chiffres différents pour la même question, et des réunions entières passées à savoir lequel est le bon.</p>
+<p>Les accès suivent le même désordre : un compte par application, des droits ajoutés à la demande et rarement retirés quand quelqu’un part. Si vous demandez qui a accès à quoi, personne ne sait vraiment répondre.</p>
+<p>Avant de parler d’IA, il faut régler ça. Pour moi, le travail repose sur deux piliers qui ne vont pas l’un sans l’autre : une identité unique par personne, et une source unique pour la donnée.</p>
+<h2>Une identité, un compte, des droits qui suivent</h2>
+<p>Le premier chantier est souvent sous-estimé parce qu’il n’a rien de spectaculaire. Chaque collaborateur a un seul compte, dans un annuaire central de type Active Directory ou Entra ID, et ce compte lui ouvre toutes les applications de l’entreprise en authentification unique.</p>
+<p>La valeur est dans les attributs de ce compte : la société, le site, le service, la fonction. Ils viennent du système RH et se mettent à jour automatiquement à chaque arrivée, mobilité ou départ. À partir de là, on construit des groupes dynamiques. Un acheteur de la filiale française rejoint tout seul le bon groupe, en change s’il change de poste, et perd tous ses accès le jour où il quitte l’entreprise. Plus personne ne gère les droits à la main, application par application. On y gagne en sécurité, on sait à tout moment qui voit quoi, et le nouvel arrivant a ses outils dès le premier jour.</p>
+<h2>Le data lake, et surtout ce qu’on en fait</h2>
+<p>Le deuxième chantier consiste à réunir la donnée dans un data lake. Chez nous, il est alimenté en continu depuis l’ERP, dans un format pensé pour l’analyse. Les extractions manuelles disparaissent et tout le monde lit la même donnée, à jour.</p>
+<p>Centraliser ne suffit pas, cependant. Le plus difficile est de rendre cette donnée consommable par chacun sans rien lâcher sur la confidentialité : une filiale ne voit pas les chiffres d’une autre, et les RH n’ont pas besoin de la même chose que la production. C’est là que les deux piliers se rejoignent. Les droits sur le data lake reposent sur les mêmes groupes dynamiques que le reste du système d’information, avec un cloisonnement par société et par rôle, jusqu’au niveau des lignes et des colonnes. Un contrôleur de gestion se connecte avec son compte habituel et ne voit que son périmètre, directement dans Excel ou dans Power BI.</p>
+<p>Une question échappe à la technique, en revanche : qui est responsable de la donnée ? Chaque grand domaine, qu’il s’agisse des clients, des articles, des fournisseurs ou de la finance, a besoin d’un responsable métier identifié, garant de sa qualité. La DSI fournit les tuyaux. Ce qui coule dedans appartient aux métiers.</p>
+<h2>Après seulement, l’IA</h2>
+<p>Une fois ces deux piliers posés, l’IA devient enfin utile. Un assistant qui interroge la donnée de l’entreprise répond juste, parce que la donnée est fiable, et il ne montre rien à quelqu’un qui n’a pas le droit de le voir, puisqu’il hérite des droits de la personne qui lui parle. Sans ce socle, l’IA amplifie le désordre : des réponses fausses construites sur des données incohérentes, ou des fuites entre services.</p>
+<p>Devenir data-centric relève donc d’un choix d’organisation plus que d’un projet technique. C’est moins photogénique qu’une démo d’IA générative, je le reconnais. Mais c’est ce qui sépare un POC qui épate en réunion d’un déploiement qui tient dans la durée.</p>
+<p>Dans le prochain texte : comment bâtir sur ce socle pour déployer l’IA à l’échelle.</p></article><div class="pn"><a href="strategie-aux-projets.html"><small>← Article précédent</small>De la stratégie aux projets : piloter l’entreprise du sommet au terrain</a><a class="nx" href="ia-a-l-echelle.html"><small>Article suivant →</small>Déployer l’IA à l’échelle : du POC à la stratégie d’entreprise</a></div></main><footer>© 2026 Vincent Gras · Digital Business Solutions Director</footer></body></html>

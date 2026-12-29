@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sécurité : le quantique et l’IA changent les règles · Vincent Gras</title><link rel="alternate" hreflang="en" href="en/securite-quantique-ia.html"><meta name="description" content="Ce que vous chiffrez aujourd’hui pourra peut-être être lu demain."><meta name="author" content="Vincent Gras">
+<meta property="og:title" content="Sécurité : le quantique et l’IA changent les règles"><meta property="og:description" content="Ce que vous chiffrez aujourd’hui pourra peut-être être lu demain."><meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--n:#071a3d;--n2:#0c2a63;--b:#2f6bff;--c:#5cc8ff;--ice:#dbe8ff;--bg:light-dark(#f6f8fd,#060f24);--ink:light-dark(#0b1630,#e6edfb);--mute:light-dark(#4b5876,#9aabcd);--rule:light-dark(#dfe5f2,#1b2a4d);--card:light-dark(#ffffff,#0c1a3a)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.15}
+a{color:inherit}.w{max-width:760px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+header{background:radial-gradient(900px 500px at 85% 10%,#2f6bff55,transparent 60%),linear-gradient(160deg,var(--n2),var(--n) 60%);color:#fff;padding-bottom:48px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;flex-wrap:wrap}
+nav b{font-family:"Inter Tight";font-size:18px;display:flex;align-items:center;gap:10px}nav b i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
+nav a{text-decoration:none;color:var(--ice);font-weight:500;font-size:15px;margin-left:18px}nav a:hover{color:#fff;text-decoration:underline}
+.kicker{color:var(--c);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-top:28px}
+header h1{font-size:clamp(30px,5vw,46px);margin:10px 0 14px;letter-spacing:-.02em}
+.by{color:#c9d6f2;font-size:15px}
+article{padding-block:44px}article h2{font-size:26px;margin:40px 0 10px}
+article p strong:only-child{display:block;font:700 22px/1.35 "Inter Tight";color:var(--b)}
+article em{color:var(--mute)}article li{margin:6px 0}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--rule);padding-block:28px 56px}
+.pn a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px;text-decoration:none}.pn a:hover{border-color:var(--b)}
+.pn small{color:var(--mute);display:block}.pn .nx{text-align:right;grid-column:2}
+.list{list-style:none;padding:0;margin:40px 0 64px;display:grid;gap:16px}
+.list a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:22px;text-decoration:none}.list a:hover{border-color:var(--b)}
+.list small{color:var(--b);font-weight:600}.list h2{font-size:22px;margin:6px 0}.list p{margin:0;color:var(--mute)}
+.grp{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:44px 0 0}
+h1.cover{font-size:clamp(40px,7vw,68px);margin:14px 0 8px}.subt{font:600 20px/1.4 "Inter Tight";color:var(--c);margin:0 0 14px}.intro{color:#c9d6f2;max-width:62ch;margin:0}
+.list{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:24px 0 40px}
+</style></head><body>
+<header><div class="w"><nav><b><i></i>Vincent Gras</b><div><a href="../index.html">CV</a><a href="index.html">Le Manifeste</a><a href="en/securite-quantique-ia.html" lang="en">English</a><a href="https://www.linkedin.com/in/vincentgras/">LinkedIn ↗</a></div></nav><div class="kicker">Manifeste pour une industrie augmentée · Hors-série</div><h1>Sécurité : le quantique et l’IA changent les règles</h1><div class="by">Vincent Gras · Décembre 2026</div></div></header>
+<main class="w"><article><p><strong>Ce que vous chiffrez aujourd’hui pourra peut-être être lu demain.</strong></p>
+<p><em>Hors-série du Manifeste. Un sujet que beaucoup de directions repoussent encore à plus tard.</em></p>
+<p>Presque toute la sécurité numérique d’une entreprise repose sur la cryptographie à clé publique : RSA, et les courbes elliptiques comme ECDSA ou EdDSA. C’est elle qui protège les connexions aux applications, les VPN, les mails, les signatures électroniques, les mises à jour de logiciels et l’authentification des équipements connectés. On s’en sert des milliers de fois par jour sans y penser.</p>
+<p>Sa solidité tient à des problèmes mathématiques que les ordinateurs classiques mettraient des milliers d’années à résoudre. Un ordinateur quantique suffisamment puissant pourrait en venir à bout en quelques heures, et ce jour-là, ces clés perdront l’essentiel de leur protection. Le chiffrement symétrique comme AES s’en sort beaucoup mieux, puisqu’il suffit d’allonger les clés. Le gros du chantier concerne donc la cryptographie à clé publique, partout où elle se cache.</p>
+<h2>Pourquoi s’en occuper dès maintenant</h2>
+<p>Personne ne sait dire quand une telle machine existera, et je me méfie de ceux qui avancent une date précise. Attendre serait pourtant une erreur, pour deux raisons.</p>
+<p>La première porte un nom : « collecter maintenant, déchiffrer plus tard ». Des attaquants stockent dès aujourd’hui des données chiffrées, en attendant de pouvoir les lire. Tout ce qui doit rester confidentiel dix ans ou plus est donc déjà exposé, qu’il s’agisse de brevets, de procédés industriels, de contrats ou de données RH.</p>
+<p>La seconde, c’est que le calendrier est déjà fixé. Le NIST, l’organisme américain de normalisation, a publié en août 2024 ses premiers standards de cryptographie post-quantique, et prévoit de déprécier RSA et les courbes elliptiques après 2030, puis de les interdire dans ses standards après 2035. En Europe, la feuille de route publiée en juin 2025 demande d’engager la transition d’ici fin 2026, et de protéger les infrastructures critiques au plus tard fin 2030. Ces dates paraissent lointaines, mais une migration cryptographique touche presque tous les systèmes et prend des années.</p>
+<h2>En parallèle, l’IA accélère déjà la course</h2>
+<p>Le quantique reste une menace à quelques années. L’IA, elle, change la sécurité dès maintenant. Elle aide à trouver des failles beaucoup plus vite, côté défense comme côté attaque. On le voit déjà : les correctifs de sécurité sortent de plus en plus souvent, et le délai entre la publication d’une faille et son exploitation se raccourcit.</p>
+<p>Appliquer les correctifs une fois par trimestre ne suffit plus. Il faut pouvoir déployer très vite chaque nouveau correctif sur tous les systèmes, en commençant par l’infrastructure : serveurs, réseau, cloud, postes de travail, équipements industriels. Cela suppose un inventaire à jour, des tests rapides, un déploiement automatisé et un suivi permanent de ce qui est à jour ou non. On fait appel au même muscle que pour la transition post-quantique, celui qui permet de connaître son système d’information et de le faire évoluer vite.</p>
+<h2>Par où commencer</h2>
+<p>Pas besoin d’être physicien pour s’y préparer. La première étape consiste à faire l’inventaire de sa cryptographie : où utilise-t-on RSA et les courbes elliptiques, dans les certificats, le VPN, les applications, les signatures de code, les équipements, chez les partenaires ? On ne migre pas ce qu’on ne connaît pas. Ensuite, on priorise selon la durée de vie des données et des équipements, on conçoit les nouveaux systèmes pour pouvoir changer d’algorithme sans tout réécrire, et on passe par une phase hybride qui combine algorithmes classiques et post-quantiques. Il faut aussi embarquer les fournisseurs en exigeant leur feuille de route dans les contrats, industrialiser la gestion des correctifs, et inscrire le tout dans la cartographie des risques et le budget pluriannuel.</p>
+<p>Pour donner un ordre de grandeur, l’inventaire se fait en quelques mois, alors que la migration se compte en années, au rythme du renouvellement des systèmes et des versions livrées par les éditeurs. L’essentiel du coût peut se loger dans les projets déjà prévus, à condition d’y intégrer l’exigence dès maintenant.</p>
+<p>L’industrie mérite une attention particulière. Les capteurs, automates et équipements de terrain restent souvent en service quinze ou vingt ans, si bien qu’un appareil installé aujourd’hui sera encore là quand sa cryptographie sera devenue vulnérable. Chaque nouvel achat devrait donc prévoir dès maintenant la mise à jour de sa cryptographie.</p>
+<p>Un dernier conseil : méfiez-vous des raccourcis. Le sujet attire déjà son lot d’offres « quantum-safe » présentées comme miraculeuses. Comme pour l’IA, la peur est mauvaise conseillère, et il est inutile de remplacer en urgence des systèmes qui fonctionnent avant que les éditeurs aient livré des versions standardisées. Ce qui presse, c’est l’inventaire et le plan, bien avant les achats.</p>
+<p>Ce qui prépare une entreprise à l’IA la prépare aussi au quantique : connaître son système d’information, le gouverner, et savoir le faire évoluer.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.helpnetsecurity.com/2026/10/28/nist-post-quantum-cryptography-migration-roadmap/">Transition to Post-Quantum Cryptography Standards, NIST IR 8547</a></li>
+<li><a href="https://digital-strategy.ec.europa.eu/en/news/eu-reinforces-its-cybersecurity-post-quantum-cryptography">EU reinforces its cybersecurity with post-quantum cryptography, Commission européenne, juin 2025</a></li>
+</ul></article><div class="pn"><a href="gouvernance-ia-au-quotidien.html"><small>← Article précédent</small>Gouverner l’IA au quotidien : juridique, harness et skills</a><a class="nx" href="organisation-adaptable.html"><small>Article suivant →</small>L’organisation adaptable : suivre le rythme d’une technologie qui accélère</a></div></main><footer>© 2026 Vincent Gras · Digital Business Solutions Director</footer></body></html>

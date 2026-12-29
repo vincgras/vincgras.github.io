@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Governing AI day to day: legal, harness and skills · Vincent Gras</title><link rel="alternate" hreflang="fr" href="../gouvernance-ia-au-quotidien.html"><meta name="description" content="An AI charter filed away in a drawer protects nobody."><meta name="author" content="Vincent Gras">
+<meta property="og:title" content="Governing AI day to day: legal, harness and skills"><meta property="og:description" content="An AI charter filed away in a drawer protects nobody."><meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--n:#071a3d;--n2:#0c2a63;--b:#2f6bff;--c:#5cc8ff;--ice:#dbe8ff;--bg:light-dark(#f6f8fd,#060f24);--ink:light-dark(#0b1630,#e6edfb);--mute:light-dark(#4b5876,#9aabcd);--rule:light-dark(#dfe5f2,#1b2a4d);--card:light-dark(#ffffff,#0c1a3a)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.15}
+a{color:inherit}.w{max-width:760px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+header{background:radial-gradient(900px 500px at 85% 10%,#2f6bff55,transparent 60%),linear-gradient(160deg,var(--n2),var(--n) 60%);color:#fff;padding-bottom:48px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;flex-wrap:wrap}
+nav b{font-family:"Inter Tight";font-size:18px;display:flex;align-items:center;gap:10px}nav b i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
+nav a{text-decoration:none;color:var(--ice);font-weight:500;font-size:15px;margin-left:18px}nav a:hover{color:#fff;text-decoration:underline}
+.kicker{color:var(--c);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-top:28px}
+header h1{font-size:clamp(30px,5vw,46px);margin:10px 0 14px;letter-spacing:-.02em}
+.by{color:#c9d6f2;font-size:15px}
+article{padding-block:44px}article h2{font-size:26px;margin:40px 0 10px}
+article p strong:only-child{display:block;font:700 22px/1.35 "Inter Tight";color:var(--b)}
+article em{color:var(--mute)}article li{margin:6px 0}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--rule);padding-block:28px 56px}
+.pn a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px;text-decoration:none}.pn a:hover{border-color:var(--b)}
+.pn small{color:var(--mute);display:block}.pn .nx{text-align:right;grid-column:2}
+.list{list-style:none;padding:0;margin:40px 0 64px;display:grid;gap:16px}
+.list a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:22px;text-decoration:none}.list a:hover{border-color:var(--b)}
+.list small{color:var(--b);font-weight:600}.list h2{font-size:22px;margin:6px 0}.list p{margin:0;color:var(--mute)}
+.grp{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:44px 0 0}
+h1.cover{font-size:clamp(40px,7vw,68px);margin:14px 0 8px}.subt{font:600 20px/1.4 "Inter Tight";color:var(--c);margin:0 0 14px}.intro{color:#c9d6f2;max-width:62ch;margin:0}
+.list{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:24px 0 40px}
+</style></head><body>
+<header><div class="w"><nav><b><i></i>Vincent Gras</b><div><a href="../../index.html">CV</a><a href="index.html">Manifesto</a><a href="../gouvernance-ia-au-quotidien.html" lang="fr">Français</a><a href="https://www.linkedin.com/in/vincentgras/">LinkedIn ↗</a></div></nav><div class="kicker">A Manifesto for Augmented Industry · Article 7/7</div><h1>Governing AI day to day: legal, harness and skills</h1><div class="by">Vincent Gras · December 2026</div></div></header>
+<main class="w"><article><p><strong>An AI charter filed away in a drawer protects nobody.</strong></p>
+<p><em>Seventh text of the Manifesto. The fourth set out the principles of governance. This one gets down to practice.</em></p>
+<p>Many companies have published an AI usage charter: a few pages, signed once, quickly forgotten. Meanwhile uses multiply, from assistants to agents that act directly inside applications. So do the risks, such as sensitive data sent to the wrong place, an unchecked answer pasted into a contract, or a tool that drifts without anyone noticing. For governance to be of any use, it has to live inside the tools themselves.</p>
+<h2>With legal, from day one</h2>
+<p>AI governance cannot rest on IT alone. I build it with legal from the outset, not at the end of the race to sign off what is already running. Together we deal with what really commits the company: compliance with GDPR and the European AI Act, vendor contract clauses, ownership of what AI produces, and a simple accountability rule under which AI-generated content sent outside remains the responsibility of whoever sends it.</p>
+<h2>Rules applied to every prompt</h2>
+<p>The legal framework then has to become rules that the AI applies on its own, with every request, without depending on the user's vigilance.</p>
+<p>The tools already allow this. In Claude Code, Anthropic's development assistant, a company can define instruction files and managed settings at organisation level, applied automatically to every session, whichever developer is using it. They specify which commands the AI may run, which files it must never read, which secrets it must never expose, and which coding standards it follows.</p>
+<p>The same principle applies to every use. Define once and for all, at organisation level, ethical rules (no automated decision about a person without human validation, no discrimination, transparency when content comes from AI) and security rules (forbidden data, actions requiring human confirmation, authorised tools and sources, no passwords in a prompt). Write them with legal, security and the business, deploy them centrally, and make sure users cannot switch them off.</p>
+<p>I have no illusions, though: an instruction given to an AI can be bypassed, for example by a prompt injection hidden in a document or an email the AI reads. These rules are therefore just one layer among others. Behind them you need strict rights, so the AI never reaches more than the user can see, controls that technically block sensitive data from leaving, human confirmation for any irreversible action, logs and monitoring, and regular tests that deliberately try to break the setup. If one layer gives way, the others hold.</p>
+<h2>A harness that learns from users</h2>
+<p>On its own, a model knows neither your processes, nor your rules, nor your data. What makes the difference is the harness, meaning the environment you build around the model, with its instructions, tools, guardrails, logs and tests. It ensures the AI behaves the same way whichever model sits behind it, and it lets you switch models when a better one comes out.</p>
+<p>Above all, the harness makes continuous improvement possible. A wrong answer, a misunderstood task or a new request reported by a user becomes a fix: a clarified instruction, an added guardrail, one more test. Users report, the team fixes, and everyone benefits from the improvement at the same time.</p>
+<h2>Shared skills, and rules by role</h2>
+<p>Skills are packaged know-how that the AI applies whenever a task calls for it, whether drafting a proposal in the company format, reviewing a contract against legal's checklist, or extracting ERP data according to access rules. They carry good practice and security rules with them. A rule written in a charter depends on everyone's memory, whereas a rule built into a skill applies every time, for everyone. That takes a single catalogue, an owner for each skill, validation before release, with legal for the most sensitive ones, and automatic deployment.</p>
+<p>Finally, rules depend on each person's role, just as with application access. An employee uses the validated assistants and skills within their scope. A business champion can build tools for their team, on authorised platforms declared in the inventory. The AI team evolves the harness and the skills, with tests and security reviews. As for sensitive data, HR, finance or health, every use goes through legal and the data owner. None of this lives in a document: account rights, the harness and the skills enforce it.</p>
+<p>Legal sets the framework, the tools apply it on their own, and user feedback improves it. That is what makes it possible to open AI to the whole company without losing control.</p>
+<p>This text closes the series. Two more complete the Manifesto: a special edition on security, and a conclusion on the art of changing.</p></article><div class="pn"><a href="ia-buy-ou-make.html"><small>← Previous article</small>AI in business: don&#x27;t buy fear, build your own tools</a><a class="nx" href="securite-quantique-ia.html"><small>Next article →</small>Security: quantum computing and AI are changing the rules</a></div></main><footer>© 2026 Vincent Gras · Digital Business Solutions Director</footer></body></html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Becoming data-centric: get structured before you talk about AI · Vincent Gras</title><link rel="alternate" hreflang="fr" href="../organisation-data-centric.html"><meta name="description" content="Stop the AI pilots until your data is clean."><meta name="author" content="Vincent Gras">
+<meta property="og:title" content="Becoming data-centric: get structured before you talk about AI"><meta property="og:description" content="Stop the AI pilots until your data is clean."><meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--n:#071a3d;--n2:#0c2a63;--b:#2f6bff;--c:#5cc8ff;--ice:#dbe8ff;--bg:light-dark(#f6f8fd,#060f24);--ink:light-dark(#0b1630,#e6edfb);--mute:light-dark(#4b5876,#9aabcd);--rule:light-dark(#dfe5f2,#1b2a4d);--card:light-dark(#ffffff,#0c1a3a)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.15}
+a{color:inherit}.w{max-width:760px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+header{background:radial-gradient(900px 500px at 85% 10%,#2f6bff55,transparent 60%),linear-gradient(160deg,var(--n2),var(--n) 60%);color:#fff;padding-bottom:48px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;flex-wrap:wrap}
+nav b{font-family:"Inter Tight";font-size:18px;display:flex;align-items:center;gap:10px}nav b i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
+nav a{text-decoration:none;color:var(--ice);font-weight:500;font-size:15px;margin-left:18px}nav a:hover{color:#fff;text-decoration:underline}
+.kicker{color:var(--c);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-top:28px}
+header h1{font-size:clamp(30px,5vw,46px);margin:10px 0 14px;letter-spacing:-.02em}
+.by{color:#c9d6f2;font-size:15px}
+article{padding-block:44px}article h2{font-size:26px;margin:40px 0 10px}
+article p strong:only-child{display:block;font:700 22px/1.35 "Inter Tight";color:var(--b)}
+article em{color:var(--mute)}article li{margin:6px 0}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--rule);padding-block:28px 56px}
+.pn a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px;text-decoration:none}.pn a:hover{border-color:var(--b)}
+.pn small{color:var(--mute);display:block}.pn .nx{text-align:right;grid-column:2}
+.list{list-style:none;padding:0;margin:40px 0 64px;display:grid;gap:16px}
+.list a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:22px;text-decoration:none}.list a:hover{border-color:var(--b)}
+.list small{color:var(--b);font-weight:600}.list h2{font-size:22px;margin:6px 0}.list p{margin:0;color:var(--mute)}
+.grp{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:44px 0 0}
+h1.cover{font-size:clamp(40px,7vw,68px);margin:14px 0 8px}.subt{font:600 20px/1.4 "Inter Tight";color:var(--c);margin:0 0 14px}.intro{color:#c9d6f2;max-width:62ch;margin:0}
+.list{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:24px 0 40px}
+</style></head><body>
+<header><div class="w"><nav><b><i></i>Vincent Gras</b><div><a href="../../index.html">CV</a><a href="index.html">Manifesto</a><a href="../organisation-data-centric.html" lang="fr">Français</a><a href="https://www.linkedin.com/in/vincentgras/">LinkedIn ↗</a></div></nav><div class="kicker">A Manifesto for Augmented Industry · Article 2/7</div><h1>Becoming data-centric: get structured before you talk about AI</h1><div class="by">Vincent Gras · December 2026</div></div></header>
+<main class="w"><article><p><strong>Stop the AI pilots until your data is clean.</strong></p>
+<p><em>Second text of the Manifesto. After strategy, the foundation.</em></p>
+<p>I say it often at work, and I mean it: data is the sinews of war. In a group operating in around ten countries, it lives everywhere. In the ERP, in Excel files passed around by email, in business applications, in the heads of a few people. Every subsidiary has its habits and every department its home-made extracts. You end up with three different figures for the same question, and whole meetings spent working out which one is right.</p>
+<p>Access rights follow the same mess. One account per application, rights added on request and rarely removed when someone leaves. Ask who has access to what, and nobody can really answer.</p>
+<p>Before talking about AI, this has to be fixed. For me the work rests on two pillars that only work together: one identity per person, and one source for the data.</p>
+<h2>One identity, one account, rights that follow</h2>
+<p>The first workstream is often underestimated because there is nothing spectacular about it. Every employee has a single account in a central directory such as Active Directory or Entra ID, and that account opens every company application through single sign-on.</p>
+<p>The value lies in the account's attributes: company, site, department, job. They come from the HR system and update automatically whenever someone joins, moves or leaves. From there you build dynamic groups. A buyer in the French subsidiary lands in the right group on their own, moves to another one if they change jobs, and loses every access on the day they leave. Nobody manages rights by hand, application by application, any more. Security improves, you know at any time who sees what, and newcomers have their tools from day one.</p>
+<h2>The data lake, and above all what you do with it</h2>
+<p>The second workstream brings the data together in a data lake. Ours is fed continuously from the ERP, in a format designed for analysis. Manual extracts disappear and everyone reads the same up-to-date data.</p>
+<p>Centralising is not enough, though. The hard part is making that data usable by everyone without giving anything away on confidentiality: one subsidiary does not see another's figures, and HR does not need the same things as production. This is where the two pillars meet. Rights on the data lake rely on the same dynamic groups as the rest of the information system, partitioned by company and by role, down to row and column level. A financial controller connects with their usual account and sees only their own scope, directly in Excel or Power BI.</p>
+<p>One question sits outside technology, however: who owns the data? Each major domain, whether customers, items, suppliers or finance, needs a named business owner who answers for its quality. IT provides the pipes. What flows through them belongs to the business.</p>
+<h2>Only then, AI</h2>
+<p>With those two pillars in place, AI finally becomes useful. An assistant that queries company data gives correct answers because the data is reliable, and it shows nothing to someone who is not allowed to see it, since it inherits the rights of the person talking to it. Without that foundation, AI amplifies the mess: wrong answers built on inconsistent data, or leaks between departments.</p>
+<p>So becoming data-centric is an organisational choice more than a technical project. It is less photogenic than a generative AI demo, I admit. But it is what separates a pilot that impresses in a meeting from a rollout that lasts.</p>
+<p>Next: how to build on that foundation to deploy AI at scale.</p></article><div class="pn"><a href="strategie-aux-projets.html"><small>← Previous article</small>From strategy to projects: steering the company from the top to the shop floor</a><a class="nx" href="ia-a-l-echelle.html"><small>Next article →</small>Deploying AI at scale: from pilot to company strategy</a></div></main><footer>© 2026 Vincent Gras · Digital Business Solutions Director</footer></body></html>
