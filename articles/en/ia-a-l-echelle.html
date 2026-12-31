@@ -1,32 +1,31 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Deploying AI at scale: from pilot to company strategy · Vincent Gras</title><link rel="alternate" hreflang="fr" href="../ia-a-l-echelle.html"><meta name="description" content="One use case rolled out in every country is worth more than a hundred pilots."><meta name="author" content="Vincent Gras">
 <meta property="og:title" content="Deploying AI at scale: from pilot to company strategy"><meta property="og:description" content="One use case rolled out in every country is worth more than a hundred pilots."><meta property="og:type" content="article">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--n:#071a3d;--n2:#0c2a63;--b:#2f6bff;--c:#5cc8ff;--ice:#dbe8ff;--bg:light-dark(#f6f8fd,#060f24);--ink:light-dark(#0b1630,#e6edfb);--mute:light-dark(#4b5876,#9aabcd);--rule:light-dark(#dfe5f2,#1b2a4d);--card:light-dark(#ffffff,#0c1a3a)}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;line-height:1.15}
-a{color:inherit}.w{max-width:760px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
-header{background:radial-gradient(900px 500px at 85% 10%,#2f6bff55,transparent 60%),linear-gradient(160deg,var(--n2),var(--n) 60%);color:#fff;padding-bottom:48px}
-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px;flex-wrap:wrap}
-nav b{font-family:"Inter Tight";font-size:18px;display:flex;align-items:center;gap:10px}nav b i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
-nav a{text-decoration:none;color:var(--ice);font-weight:500;font-size:15px;margin-left:18px}nav a:hover{color:#fff;text-decoration:underline}
-.kicker{color:var(--c);font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-top:28px}
-header h1{font-size:clamp(30px,5vw,46px);margin:10px 0 14px;letter-spacing:-.02em}
-.by{color:#c9d6f2;font-size:15px}
-article{padding-block:44px}article h2{font-size:26px;margin:40px 0 10px}
-article p strong:only-child{display:block;font:700 22px/1.35 "Inter Tight";color:var(--b)}
-article em{color:var(--mute)}article li{margin:6px 0}
-.pn{display:grid;grid-template-columns:1fr 1fr;gap:16px;border-top:1px solid var(--rule);padding-block:28px 56px}
-.pn a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px;text-decoration:none}.pn a:hover{border-color:var(--b)}
-.pn small{color:var(--mute);display:block}.pn .nx{text-align:right;grid-column:2}
-.list{list-style:none;padding:0;margin:40px 0 64px;display:grid;gap:16px}
-.list a{display:block;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:22px;text-decoration:none}.list a:hover{border-color:var(--b)}
-.list small{color:var(--b);font-weight:600}.list h2{font-size:22px;margin:6px 0}.list p{margin:0;color:var(--mute)}
-.grp{font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:44px 0 0}
-h1.cover{font-size:clamp(40px,7vw,68px);margin:14px 0 8px}.subt{font:600 20px/1.4 "Inter Tight";color:var(--c);margin:0 0 14px}.intro{color:#c9d6f2;max-width:62ch;margin:0}
-.list{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
-footer{text-align:center;color:var(--mute);font-size:14px;padding:24px 0 40px}
+@font-face{font-family:Archivo;src:url(../../archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light;--ink:#15193a;--b:#26349c;--y:#ffe36e;--p:#f3b9c8;--s:#e7eaf1;--mute:#555b7a;--rule:#c6cbe4;--n:#15193a;--c:#ffe36e;--card:#fff;--bg:#fff;--ice:#e7eaf1}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:400 1.0625rem/1.6 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2{font-stretch:118%;font-weight:750;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h3,h4{font-weight:700;line-height:1.3;margin:0}a{color:var(--b);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:.75rem 2rem;padding-block:1.25rem;flex-wrap:wrap}
+nav b{font-stretch:112%;font-weight:700;font-size:1.0625rem}nav b i{display:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.w{width:min(760px,100% - 2.5rem);margin-inline:auto}
+header .w{width:min(1120px,100% - 2.5rem)}header{border-bottom:1.5px solid var(--b);padding-bottom:clamp(2.5rem,6vw,4rem);background-image:linear-gradient(#eff1f8 1px,transparent 1px),linear-gradient(90deg,#eff1f8 1px,transparent 1px);background-size:24px 24px}
+nav div{display:flex;gap:.4rem 1.25rem;flex-wrap:wrap}
+header .w>:not(nav){max-width:760px;margin-inline:auto}
+.kicker{color:var(--b);font-weight:600;margin-top:clamp(1.5rem,5vw,3.5rem)!important}header h1{font-size:clamp(2rem,4.8vw,3.25rem);margin-block:.7rem 1rem}.by{color:var(--mute)}
+article{padding-block:3rem 3.5rem;font-size:1.125rem;line-height:1.7}article p{margin:0 0 1.15rem}article h2{font-size:1.6rem;margin:2.75rem 0 .8rem}
+article p strong:only-child{display:block;font-size:1.45rem;line-height:1.4;font-weight:650;border-left:8px solid var(--y);padding-left:1.1rem}article em{color:var(--mute)}article li{margin:.4rem 0}article li::marker{color:var(--b)}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:2rem;padding-block:0 4rem}.pn a{border-top:1.5px solid var(--ink);padding-top:.9rem;font-weight:650;line-height:1.4}.pn small{display:block;color:var(--mute);font-weight:400;font-size:1rem;margin-bottom:.25rem}.pn .nx{text-align:right;grid-column:2}
+header .w>.top{max-width:none}.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:2rem 4rem;align-items:center}.top .art2{width:100%;height:auto;display:block}
+h1.cover{font-size:clamp(2.1rem,5vw,3.9rem);max-width:15ch}.subt{font-size:1.3rem;line-height:1.4;font-weight:650;color:var(--b);margin:0 0 1rem}.intro{max-width:62ch;margin:0}
+.cover-page main.w{width:min(1120px,100% - 2.5rem);padding-bottom:4rem}.grp{font-size:clamp(1.6rem,3.2vw,2.2rem);margin:4rem 0 1.5rem}
+.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:2.25rem 1.75rem}.list a{display:block;border-top:1.5px solid var(--ink);padding-top:.9rem;text-decoration:none;color:var(--ink)}.list small{color:var(--b);font-weight:650;font-size:1rem}.list h2{font-size:1.25rem;line-height:1.3;font-stretch:100%;letter-spacing:0;font-weight:700;margin:.2rem 0 .4rem;color:var(--b);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}.list a:hover h2{text-decoration-thickness:2px}.list p{margin:0;color:#3b4163}
+footer{background:var(--b);color:#fff;text-align:center;padding:1.75rem 1.25rem}
+@media(max-width:700px){.pn,.top{grid-template-columns:1fr}.pn .nx{grid-column:1;text-align:left}.top .art2{max-width:210px}}
 </style></head><body>
 <header><div class="w"><nav><b><i></i>Vincent Gras</b><div><a href="../../index.html">CV</a><a href="index.html">Manifesto</a><a href="../ia-a-l-echelle.html" lang="fr">Français</a><a href="https://www.linkedin.com/in/vincentgras/">LinkedIn ↗</a></div></nav><div class="kicker">A Manifesto for Augmented Industry · Article 3/7</div><h1>Deploying AI at scale: from pilot to company strategy</h1><div class="by">Vincent Gras · December 2026</div></div></header>
 <main class="w"><article><p><strong>One use case rolled out in every country is worth more than a hundred pilots.</strong></p>
